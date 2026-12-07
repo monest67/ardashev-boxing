@@ -1,1 +1,0 @@
-# ardashev-boxing
